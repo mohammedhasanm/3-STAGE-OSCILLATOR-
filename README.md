@@ -1,6 +1,6 @@
 # 3-STAGE-OSCILLATOR-
-## REG NUM :
-## NAME :
+## REG NUM: 26019632
+## NAME : MOHAMMED HASAN M
 
 ## Aim: To Design CMOS 3 stage oscillator and OP analysis.
 
@@ -40,6 +40,7 @@ Net list and Run in the simulation window to start the Simulation.
 When simulation finishes, the transient automatically will be popped up along file.
 
 ## waveform:
+<img width="585" height="302" alt="image" src="https://github.com/user-attachments/assets/d968e39c-c9da-45a1-867b-afbd76b7ebec" />
 
 
 ## Result:
